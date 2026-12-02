@@ -1,0 +1,98 @@
+[
+  {
+    "id": "dxb-downtown",
+    "from": "Dubai Int'l Airport (DXB)",
+    "to": "Downtown Dubai & DIFC",
+    "fromAr": "مطار دبي الدولي (DXB)",
+    "toAr": "وسط مدينة دبي وDIFC",
+    "distanceKm": 16,
+    "durationMin": 20,
+    "sedanAed": 450,
+    "suvAed": 590,
+    "luxuryAed": 890
+  },
+  {
+    "id": "dxb-palm",
+    "from": "Dubai Int'l Airport (DXB)",
+    "to": "Palm Jumeirah & Atlantis",
+    "fromAr": "مطار دبي الدولي (DXB)",
+    "toAr": "نخلة جميرا وأتلانتس",
+    "distanceKm": 35,
+    "durationMin": 35,
+    "sedanAed": 520,
+    "suvAed": 680,
+    "luxuryAed": 1050
+  },
+  {
+    "id": "dxb-marina",
+    "from": "Dubai Int'l Airport (DXB)",
+    "to": "Dubai Marina & JBR",
+    "fromAr": "مطار دبي الدولي (DXB)",
+    "toAr": "دبي مارينا وJBR",
+    "distanceKm": 33,
+    "durationMin": 32,
+    "sedanAed": 490,
+    "suvAed": 640,
+    "luxuryAed": 980
+  },
+  {
+    "id": "dwc-downtown",
+    "from": "Al Maktoum Airport (DWC / Jetex)",
+    "to": "Downtown Dubai / Palm Jumeirah",
+    "fromAr": "مطار آل مكتوم (DWC / جيتكس)",
+    "toAr": "وسط دبي / نخلة جميرا",
+    "distanceKm": 48,
+    "durationMin": 42,
+    "sedanAed": 580,
+    "suvAed": 740,
+    "luxuryAed": 1180
+  },
+  {
+    "id": "dubai-abudhabi",
+    "from": "Dubai (Any District)",
+    "to": "Abu Dhabi Downtown / Saadiyat",
+    "fromAr": "دبي (أي منطقة)",
+    "toAr": "وسط أبوظبي / جزيرة السعديات",
+    "distanceKm": 142,
+    "durationMin": 85,
+    "sedanAed": 950,
+    "suvAed": 1190,
+    "luxuryAed": 1850
+  },
+  {
+    "id": "dubai-auh",
+    "from": "Dubai (Any District)",
+    "to": "Zayed Int'l Airport (AUH)",
+    "fromAr": "دبي (أي منطقة)",
+    "toAr": "مطار زايد الدولي (AUH)",
+    "distanceKm": 122,
+    "durationMin": 72,
+    "sedanAed": 890,
+    "suvAed": 1120,
+    "luxuryAed": 1720
+  },
+  {
+    "id": "dubai-alain",
+    "from": "Dubai (Any District)",
+    "to": "Al Ain Oasis & Jebel Hafeet",
+    "fromAr": "دبي (أي منطقة)",
+    "toAr": "واحة العين وجبل حفيت",
+    "distanceKm": 148,
+    "durationMin": 95,
+    "sedanAed": 1050,
+    "suvAed": 1290,
+    "luxuryAed": 1990
+  },
+  {
+    "id": "dubai-rak",
+    "from": "Dubai (Any District)",
+    "to": "Ras Al Khaimah & Al Marjan Island",
+    "fromAr": "دبي (أي منطقة)",
+    "toAr": "رأس الخيمة وجزيرة المرجان",
+    "distanceKm": 106,
+    "durationMin": 70,
+    "sedanAed": 860,
+    "suvAed": 1080,
+    "luxuryAed": 1650
+  }
+]

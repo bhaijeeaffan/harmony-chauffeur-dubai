@@ -1,0 +1,6 @@
+{
+  "name": "HARMONY CHAUFFEUR — Luxury Chauffeur Service Dubai",
+  "description": "Bespoke luxury chauffeur service and private airport transfers across Dubai and the UAE featuring Mercedes-Maybach, Rolls-Royce, and RTA-licensed executive drivers 24/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,374 @@
+[
+  {
+    "id": "mercedes-s-class",
+    "name": "Mercedes-Benz S-Class S580",
+    "nameAr": "مرسيدس بنز إس كلاس S580",
+    "brand": "Mercedes-Benz",
+    "category": "Sedan",
+    "tagline": "Executive benchmark for quiet Dubai transfers",
+    "taglineAr": "معيار الفخامة التنفيذية لتنقلات دبي الهادئة",
+    "passengers": 3,
+    "luggage": 3,
+    "hourlyAed": 350,
+    "oldHourlyAed": 420,
+    "transferAed": 450,
+    "dailyAed": 2800,
+    "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
+    "gallery": [
+      "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg",
+      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg"
+    ],
+    "colors": [
+      { "name": "High-Tech Silver", "nameAr": "فضي لؤلؤي", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" },
+      { "name": "Slate Blue", "nameAr": "أزرق صخري", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" },
+      { "name": "Celadon Sage", "nameAr": "أخضر هادئ", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg" }
+    ],
+    "specs": {
+      "engine": "4.0L V8 Mild-Hybrid",
+      "cabin": "Nappa Leather · 4-Zone Climate",
+      "wifi": "5G Onboard High-Speed Wi-Fi",
+      "chauffeur": "RTA Executive Certified"
+    },
+    "features": ["Executive Rear Lounge", "Burmester 4D Surround", "Acoustic Privacy Glass", "Chilled Voss Water", "USB-C Fast Charging"],
+    "featured": true,
+    "heroSwatchKey": "silver"
+  },
+  {
+    "id": "mercedes-maybach-s680",
+    "name": "Mercedes-Maybach S680",
+    "nameAr": "مرسيدس مايباخ S680",
+    "brand": "Mercedes-Maybach",
+    "category": "Luxury",
+    "tagline": "First-class sanctuary crafted for diplomatic poise",
+    "taglineAr": "ملاذ الدرجة الأولى المصمم بأعلى معايير الرقي",
+    "passengers": 3,
+    "luggage": 3,
+    "hourlyAed": 650,
+    "oldHourlyAed": 780,
+    "transferAed": 890,
+    "dailyAed": 5200,
+    "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg",
+    "gallery": [
+      "/src/assets/images/hero_maybach_slate_1796162308229.jpg",
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg",
+      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg"
+    ],
+    "colors": [
+      { "name": "Nautical Slate", "nameAr": "أزرق بحري هادئ", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" },
+      { "name": "Silver Metallic", "nameAr": "فضي معدني", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" },
+      { "name": "Sage Pearl", "nameAr": "أخضر لؤلؤي", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg" }
+    ],
+    "specs": {
+      "engine": "6.0L Biturbo V12",
+      "cabin": "Executive Calf-Rest Recliners",
+      "wifi": "5G Private Hotspot",
+      "chauffeur": "VIP Diplomatic Specialist"
+    },
+    "features": ["43.5° Reclining Rear Seats", "Rear MBUX OLED Tablets", "Silver Champagne Flutes", "Active Road Noise Cancellation", "Fold-Out Writing Tables"],
+    "featured": true,
+    "heroSwatchKey": "blue"
+  },
+  {
+    "id": "rolls-royce-ghost",
+    "name": "Rolls-Royce Ghost Extended",
+    "nameAr": "رولز رويس جوست الممتدة",
+    "brand": "Rolls-Royce",
+    "category": "Luxury",
+    "tagline": "Whisper-quiet arrival for Dubai's finest addresses",
+    "taglineAr": "وصول هادئ وفائق الفخامة لأرقى عناوين دبي",
+    "passengers": 3,
+    "luggage": 3,
+    "hourlyAed": 1150,
+    "oldHourlyAed": 1350,
+    "transferAed": 1650,
+    "dailyAed": 9200,
+    "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg",
+    "gallery": [
+      "/src/assets/images/hero_ghost_sage_1796162309807.jpg",
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg",
+      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg"
+    ],
+    "colors": [
+      { "name": "Celadon Mint", "nameAr": "أخضر سيلادون", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg" },
+      { "name": "Silver Tempest", "nameAr": "فضي كلاسيكي", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" },
+      { "name": "Twilight Blue", "nameAr": "أزرق شفق", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" }
+    ],
+    "specs": {
+      "engine": "6.75L Twin-Turbo V12",
+      "cabin": "Starlight Headliner · Lambswool",
+      "wifi": "5G Dedicated Cabin Link",
+      "chauffeur": "White-Glove Protocol Master"
+    },
+    "features": ["Power-Assisted Coach Doors", "Planar Magic Carpet Suspension", "Bespoke Audio System", "Rear Theatre Configuration", "Chilled Beverage Cooler"],
+    "featured": true,
+    "heroSwatchKey": "sage"
+  },
+  {
+    "id": "range-rover-autobiography",
+    "name": "Range Rover Autobiography LWB",
+    "nameAr": "رينج روفر أوتوبايوجرافي",
+    "brand": "Range Rover",
+    "category": "SUV",
+    "tagline": "Commanding visibility paired with serene cabin stillness",
+    "taglineAr": "حضور مهيب ورؤية شاملة مع هدوء مقصورة استثنائي",
+    "passengers": 4,
+    "luggage": 4,
+    "hourlyAed": 520,
+    "oldHourlyAed": 600,
+    "transferAed": 680,
+    "dailyAed": 4100,
+    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+    "gallery": [
+      "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+    ],
+    "colors": [
+      { "name": "Alabaster White", "nameAr": "أبيض مرمر", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg" },
+      { "name": "Slate Metallic", "nameAr": "رمادي صخري", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" }
+    ],
+    "specs": {
+      "engine": "4.4L Twin-Turbo V8",
+      "cabin": "Semi-Aniline Perlino Leather",
+      "wifi": "5G Dual-SIM Cabin Wi-Fi",
+      "chauffeur": "RTA Executive Certified"
+    },
+    "features": ["Executive Class Comfort Plus", "Meridian Signature Sound", "Deployable Side Steps", "Air Purification Pro", "Panoramic Sliding Roof"]
+  },
+  {
+    "id": "bmw-7-series-760i",
+    "name": "BMW 7 Series 760i xDrive",
+    "nameAr": "بي إم دبليو الفئة السابعة 760i",
+    "brand": "BMW",
+    "category": "Sedan",
+    "tagline": "Architectural minimalism with 31-inch theatre lounge",
+    "taglineAr": "بساطة معمارية مع شاشة مسرح خلفية قياس 31 بوصة",
+    "passengers": 3,
+    "luggage": 3,
+    "hourlyAed": 380,
+    "transferAed": 490,
+    "dailyAed": 3000,
+    "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
+    "gallery": [
+      "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+    ],
+    "colors": [
+      { "name": "Oxide Silver", "nameAr": "فضي مؤكسد", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" },
+      { "name": "Mineral Blue", "nameAr": "أزرق معدني", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" }
+    ],
+    "specs": {
+      "engine": "4.4L TwinPower V8",
+      "cabin": "Cashmere Wool & Merino",
+      "wifi": "5G Personal eSIM",
+      "chauffeur": "RTA Executive Certified"
+    },
+    "features": ["8K Rear Theatre Screen", "Automatic Comfort Doors", "Bowers & Wilkins Diamond", "Touchscreen Door Controls", "Ambient Light Bar"]
+  },
+  {
+    "id": "mercedes-v-class-vip",
+    "name": "Mercedes-Benz V-Class VIP Lounge",
+    "nameAr": "مرسيدس بنز في كلاس VIP",
+    "brand": "Mercedes-Benz",
+    "category": "Van",
+    "tagline": "Private boardroom mobility for families and delegations",
+    "taglineAr": "قاعة اجتماعات متنقلة للعائلات والوفود التنفيذية",
+    "passengers": 6,
+    "luggage": 6,
+    "hourlyAed": 410,
+    "transferAed": 520,
+    "dailyAed": 3200,
+    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+    "gallery": [
+      "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+    ],
+    "colors": [
+      { "name": "Arctic White", "nameAr": "أبيض قطبي", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg" },
+      { "name": "Silver Metallic", "nameAr": "فضي معدني", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" }
+    ],
+    "specs": {
+      "engine": "2.0L Turbo Diesel Smooth",
+      "cabin": "Conference Face-to-Face Seating",
+      "wifi": "5G Multi-Device Router",
+      "chauffeur": "Group & Airport Specialist"
+    },
+    "features": ["6 Captain Massage Chairs", "Dual Electric Sliding Doors", "Conference Folding Table", "HDMI Presentation Screen", "Generous Luggage Hold"]
+  },
+  {
+    "id": "cadillac-escalade-esv",
+    "name": "Cadillac Escalade ESV Platinum",
+    "nameAr": "كاديلاك إسكاليد بلاتينيوم",
+    "brand": "Cadillac",
+    "category": "SUV",
+    "tagline": "Full-size luxury presence for VIP groups and baggage",
+    "taglineAr": "مساحة رحبة وحضور فاخر لكبار الشخصيات والمجموعات",
+    "passengers": 6,
+    "luggage": 6,
+    "hourlyAed": 460,
+    "transferAed": 590,
+    "dailyAed": 3600,
+    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+    "gallery": [
+      "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+    ],
+    "colors": [
+      { "name": "Crystal White", "nameAr": "أبيض كريستالي", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg" }
+    ],
+    "specs": {
+      "engine": "6.2L V8 Magnetic Ride",
+      "cabin": "36-Speaker AKG Studio Reference",
+      "wifi": "5G Onboard Wi-Fi",
+      "chauffeur": "RTA Executive Certified"
+    },
+    "features": ["Air Ride Adaptive Suspension", "Dual 12.6-inch Rear Displays", "Console Refrigerator", "Extended ESV Luggage Bay", "Tinted Privacy Glass"]
+  },
+  {
+    "id": "mercedes-eqs-580",
+    "name": "Mercedes-Benz EQS 580 Electric",
+    "nameAr": "مرسيدس بنز EQS 580 الكهربائية",
+    "brand": "Mercedes-Benz",
+    "category": "Electric",
+    "tagline": "Zero-emission serenity engineered for sustainable luxury",
+    "taglineAr": "هدوء كهربائي بالكامل لتنقل فاخر ومستدام في دبي",
+    "passengers": 3,
+    "luggage": 3,
+    "hourlyAed": 390,
+    "transferAed": 480,
+    "dailyAed": 3100,
+    "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
+    "gallery": [
+      "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+    ],
+    "colors": [
+      { "name": "High-Tech Silver", "nameAr": "فضي تقني", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" },
+      { "name": "Sage Whisper", "nameAr": "أخضر هادئ", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg" }
+    ],
+    "specs": {
+      "engine": "Dual-Motor 100% Electric",
+      "cabin": "HEPA Energizing Air Control",
+      "wifi": "5G High-Speed Wi-Fi",
+      "chauffeur": "Eco-Chauffeur Certified"
+    },
+    "features": ["Zero Tailpipe Emissions", "Whisper-Quiet Electric Glide", "MBUX Rear Comfort Tablet", "Rear-Axle Smooth Steering", "Organic Still Refreshments"]
+  },
+  {
+    "id": "bmw-i7-xdrive60",
+    "name": "BMW i7 xDrive60 Electric",
+    "nameAr": "بي إم دبليو i7 الكهربائية",
+    "brand": "BMW",
+    "category": "Electric",
+    "tagline": "Silent all-electric flagship with lounge reclining comfort",
+    "taglineAr": "سيدان كهربائية فاخرة بصمت تام ومقصورة استرخاء",
+    "passengers": 3,
+    "luggage": 3,
+    "hourlyAed": 420,
+    "transferAed": 530,
+    "dailyAed": 3350,
+    "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg",
+    "gallery": [
+      "/src/assets/images/hero_maybach_slate_1796162308229.jpg",
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+    ],
+    "colors": [
+      { "name": "Slate Grey-Blue", "nameAr": "أزرق صخري", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" }
+    ],
+    "specs": {
+      "engine": "536 hp All-Electric AWD",
+      "cabin": "Executive Lounge Merino",
+      "wifi": "5G Cabin Wi-Fi",
+      "chauffeur": "Eco-Chauffeur Certified"
+    },
+    "features": ["Zero Emissions Corporate Fleet", "Sky Lounge Panoramic LED Roof", "Rear Door Touch Controllers", "Acoustic Laminated Glass", "Wireless Charging Cradle"]
+  },
+  {
+    "id": "bentley-flying-spur",
+    "name": "Bentley Flying Spur Mulliner",
+    "nameAr": "بنتلي فلاينج سبير مولينر",
+    "brand": "Bentley",
+    "category": "Luxury",
+    "tagline": "Hand-stitched British grand touring for milestone moments",
+    "taglineAr": "حرفية بريطانية فاخرة للمناسبات واللحظات الاستثنائية",
+    "passengers": 3,
+    "luggage": 2,
+    "hourlyAed": 980,
+    "oldHourlyAed": 1150,
+    "transferAed": 1390,
+    "dailyAed": 7900,
+    "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg",
+    "gallery": [
+      "/src/assets/images/hero_ghost_sage_1796162309807.jpg",
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+    ],
+    "colors": [
+      { "name": "Brodgar Sage", "nameAr": "أخضر برودجار", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg" }
+    ],
+    "specs": {
+      "engine": "4.0L V8 Twin-Turbo",
+      "cabin": "Diamond-in-Diamond Quilting",
+      "wifi": "5G High-Speed Wi-Fi",
+      "chauffeur": "VIP Protocol Specialist"
+    },
+    "features": ["Naim for Bentley Audio", "Electric Picnic Tables", "Touch Screen Rear Remote", "Air Ioniser Climate Control", "Complimentary Floral Styling Option"]
+  },
+  {
+    "id": "lexus-lx-600-vip",
+    "name": "Lexus LX 600 VIP 4-Seater",
+    "nameAr": "لكزس LX 600 VIP رباعية المقاعد",
+    "brand": "Lexus",
+    "category": "SUV",
+    "tagline": "Four-seat desert-to-downtown executive sanctuary",
+    "taglineAr": "فخامة يابانية بأربعة مقاعد للرحلات داخل وخارج دبي",
+    "passengers": 3,
+    "luggage": 4,
+    "hourlyAed": 440,
+    "transferAed": 560,
+    "dailyAed": 3500,
+    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+    "gallery": [
+      "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+    ],
+    "colors": [
+      { "name": "Sonic Quartz", "nameAr": "أبيض كوارتز", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg" }
+    ],
+    "specs": {
+      "engine": "3.5L V6 Twin-Turbo",
+      "cabin": "48° Rear Ottoman Massage",
+      "wifi": "5G Cabin Wi-Fi",
+      "chauffeur": "Intercity UAE Specialist"
+    },
+    "features": ["Independent Rear Ottoman", "Mark Levinson 25-Speaker Audio", "Overhead Sunshades", "Rear Console Touch Panel", "All-Emirate Comfort Tuning"]
+  },
+  {
+    "id": "mercedes-sprinter-vip",
+    "name": "Mercedes-Benz Sprinter Jet Lounge",
+    "nameAr": "مرسيدس بنز سبرينتر جيت لاونج",
+    "brand": "Mercedes-Benz",
+    "category": "Van",
+    "tagline": "Private jet cabin ergonomics for up to 9 guests",
+    "taglineAr": "مقصورة بمستوى الطائرات الخاصة تتسع حتى 9 ضيوف",
+    "passengers": 9,
+    "luggage": 10,
+    "hourlyAed": 720,
+    "transferAed": 950,
+    "dailyAed": 5800,
+    "image": "/src/assets/images/cabin_interior_detail_1796162311454.jpg",
+    "gallery": [
+      "/src/assets/images/cabin_interior_detail_1796162311454.jpg",
+      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg"
+    ],
+    "colors": [
+      { "name": "Pearl Silver", "nameAr": "فضي لؤلؤي", "hex": "#C9CED6", "image": "/src/assets/images/cabin_interior_detail_1796162311454.jpg" }
+    ],
+    "specs": {
+      "engine": "3.0L V6 Executive Chassis",
+      "cabin": "9 Reclining Aviation Seats",
+      "wifi": "Starlink / Dual-5G Router",
+      "chauffeur": "Dedicated Roadshow Lead"
+    },
+    "features": ["43-inch 4K Smart TV", "Nespresso Espresso Bar", "Full Standing Headroom", "Power Privacy Partition", "10 Full-Size Suitcases Capacity"]
+  }
+]
