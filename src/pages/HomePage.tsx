@@ -466,7 +466,7 @@ export const HomePage: React.FC = () => {
           className="lg:col-span-7 relative rounded-[36px] md:rounded-[44px] bg-[#E8E9EC] dark:bg-[#1B1C20] border border-black/8 dark:border-white/8 overflow-hidden min-h-[380px] sm:min-h-[440px]"
         >
           <SafeImage
-            src="/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+            src="/src/assets/images/cabin_interior_detail_1796162311454.webp"
             alt="Harmony Chauffeur executive cabin interior with interactive hotspots"
             className="w-full h-full object-cover absolute inset-0"
           />
@@ -542,7 +542,7 @@ export const HomePage: React.FC = () => {
 
           <div className="my-5 aspect-[4/3] rounded-[26px] overflow-hidden">
             <SafeImage
-              src="/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg"
+              src="/src/assets/images/dubai_chauffeur_skyline_1796162313072.webp"
               alt="Chauffeur welcoming guest in Downtown Dubai"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             />
@@ -611,7 +611,7 @@ export const HomePage: React.FC = () => {
           </div>
           <div className="absolute -end-10 bottom-0 w-[108%] h-[74%]">
             <SafeImage
-              src="/src/assets/images/hero_ghost_sage_1796162309807.jpg"
+              src="/src/assets/images/hero_ghost_sage_1796162309807.webp"
               alt="Rolls-Royce Ghost Extended studio profile"
               className="w-full h-full object-cover object-left group-hover:scale-105 transition-transform duration-500"
             />

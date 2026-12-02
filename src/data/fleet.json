@@ -13,16 +13,16 @@
     "oldHourlyAed": 420,
     "transferAed": 450,
     "dailyAed": 2800,
-    "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
+    "image": "/src/assets/images/hero_sclass_silver_1796162307251.webp",
     "gallery": [
-      "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg",
-      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg"
+      "/src/assets/images/hero_sclass_silver_1796162307251.webp",
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp",
+      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.webp"
     ],
     "colors": [
-      { "name": "High-Tech Silver", "nameAr": "فضي لؤلؤي", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" },
-      { "name": "Slate Blue", "nameAr": "أزرق صخري", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" },
-      { "name": "Celadon Sage", "nameAr": "أخضر هادئ", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg" }
+      { "name": "High-Tech Silver", "nameAr": "فضي لؤلؤي", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.webp" },
+      { "name": "Slate Blue", "nameAr": "أزرق صخري", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.webp" },
+      { "name": "Celadon Sage", "nameAr": "أخضر هادئ", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.webp" }
     ],
     "specs": {
       "engine": "4.0L V8 Mild-Hybrid",
@@ -48,16 +48,16 @@
     "oldHourlyAed": 780,
     "transferAed": 890,
     "dailyAed": 5200,
-    "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg",
+    "image": "/src/assets/images/hero_maybach_slate_1796162308229.webp",
     "gallery": [
-      "/src/assets/images/hero_maybach_slate_1796162308229.jpg",
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg",
-      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg"
+      "/src/assets/images/hero_maybach_slate_1796162308229.webp",
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp",
+      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.webp"
     ],
     "colors": [
-      { "name": "Nautical Slate", "nameAr": "أزرق بحري هادئ", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" },
-      { "name": "Silver Metallic", "nameAr": "فضي معدني", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" },
-      { "name": "Sage Pearl", "nameAr": "أخضر لؤلؤي", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg" }
+      { "name": "Nautical Slate", "nameAr": "أزرق بحري هادئ", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.webp" },
+      { "name": "Silver Metallic", "nameAr": "فضي معدني", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.webp" },
+      { "name": "Sage Pearl", "nameAr": "أخضر لؤلؤي", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.webp" }
     ],
     "specs": {
       "engine": "6.0L Biturbo V12",
@@ -83,16 +83,16 @@
     "oldHourlyAed": 1350,
     "transferAed": 1650,
     "dailyAed": 9200,
-    "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg",
+    "image": "/src/assets/images/hero_ghost_sage_1796162309807.webp",
     "gallery": [
-      "/src/assets/images/hero_ghost_sage_1796162309807.jpg",
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg",
-      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg"
+      "/src/assets/images/hero_ghost_sage_1796162309807.webp",
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp",
+      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.webp"
     ],
     "colors": [
-      { "name": "Celadon Mint", "nameAr": "أخضر سيلادون", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg" },
-      { "name": "Silver Tempest", "nameAr": "فضي كلاسيكي", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" },
-      { "name": "Twilight Blue", "nameAr": "أزرق شفق", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" }
+      { "name": "Celadon Mint", "nameAr": "أخضر سيلادون", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.webp" },
+      { "name": "Silver Tempest", "nameAr": "فضي كلاسيكي", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.webp" },
+      { "name": "Twilight Blue", "nameAr": "أزرق شفق", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.webp" }
     ],
     "specs": {
       "engine": "6.75L Twin-Turbo V12",
@@ -118,14 +118,14 @@
     "oldHourlyAed": 600,
     "transferAed": 680,
     "dailyAed": 4100,
-    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.webp",
     "gallery": [
-      "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+      "/src/assets/images/fleet_suv_rangerover_1796162310559.webp",
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp"
     ],
     "colors": [
-      { "name": "Alabaster White", "nameAr": "أبيض مرمر", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg" },
-      { "name": "Slate Metallic", "nameAr": "رمادي صخري", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" }
+      { "name": "Alabaster White", "nameAr": "أبيض مرمر", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.webp" },
+      { "name": "Slate Metallic", "nameAr": "رمادي صخري", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.webp" }
     ],
     "specs": {
       "engine": "4.4L Twin-Turbo V8",
@@ -148,14 +148,14 @@
     "hourlyAed": 380,
     "transferAed": 490,
     "dailyAed": 3000,
-    "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
+    "image": "/src/assets/images/hero_sclass_silver_1796162307251.webp",
     "gallery": [
-      "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+      "/src/assets/images/hero_sclass_silver_1796162307251.webp",
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp"
     ],
     "colors": [
-      { "name": "Oxide Silver", "nameAr": "فضي مؤكسد", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" },
-      { "name": "Mineral Blue", "nameAr": "أزرق معدني", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" }
+      { "name": "Oxide Silver", "nameAr": "فضي مؤكسد", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.webp" },
+      { "name": "Mineral Blue", "nameAr": "أزرق معدني", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.webp" }
     ],
     "specs": {
       "engine": "4.4L TwinPower V8",
@@ -178,14 +178,14 @@
     "hourlyAed": 410,
     "transferAed": 520,
     "dailyAed": 3200,
-    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.webp",
     "gallery": [
-      "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+      "/src/assets/images/fleet_suv_rangerover_1796162310559.webp",
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp"
     ],
     "colors": [
-      { "name": "Arctic White", "nameAr": "أبيض قطبي", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg" },
-      { "name": "Silver Metallic", "nameAr": "فضي معدني", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" }
+      { "name": "Arctic White", "nameAr": "أبيض قطبي", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.webp" },
+      { "name": "Silver Metallic", "nameAr": "فضي معدني", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.webp" }
     ],
     "specs": {
       "engine": "2.0L Turbo Diesel Smooth",
@@ -208,13 +208,13 @@
     "hourlyAed": 460,
     "transferAed": 590,
     "dailyAed": 3600,
-    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.webp",
     "gallery": [
-      "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+      "/src/assets/images/fleet_suv_rangerover_1796162310559.webp",
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp"
     ],
     "colors": [
-      { "name": "Crystal White", "nameAr": "أبيض كريستالي", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg" }
+      { "name": "Crystal White", "nameAr": "أبيض كريستالي", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.webp" }
     ],
     "specs": {
       "engine": "6.2L V8 Magnetic Ride",
@@ -237,14 +237,14 @@
     "hourlyAed": 390,
     "transferAed": 480,
     "dailyAed": 3100,
-    "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
+    "image": "/src/assets/images/hero_sclass_silver_1796162307251.webp",
     "gallery": [
-      "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+      "/src/assets/images/hero_sclass_silver_1796162307251.webp",
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp"
     ],
     "colors": [
-      { "name": "High-Tech Silver", "nameAr": "فضي تقني", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg" },
-      { "name": "Sage Whisper", "nameAr": "أخضر هادئ", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg" }
+      { "name": "High-Tech Silver", "nameAr": "فضي تقني", "hex": "#C9CED6", "image": "/src/assets/images/hero_sclass_silver_1796162307251.webp" },
+      { "name": "Sage Whisper", "nameAr": "أخضر هادئ", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.webp" }
     ],
     "specs": {
       "engine": "Dual-Motor 100% Electric",
@@ -267,13 +267,13 @@
     "hourlyAed": 420,
     "transferAed": 530,
     "dailyAed": 3350,
-    "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg",
+    "image": "/src/assets/images/hero_maybach_slate_1796162308229.webp",
     "gallery": [
-      "/src/assets/images/hero_maybach_slate_1796162308229.jpg",
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+      "/src/assets/images/hero_maybach_slate_1796162308229.webp",
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp"
     ],
     "colors": [
-      { "name": "Slate Grey-Blue", "nameAr": "أزرق صخري", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg" }
+      { "name": "Slate Grey-Blue", "nameAr": "أزرق صخري", "hex": "#8FA3BD", "image": "/src/assets/images/hero_maybach_slate_1796162308229.webp" }
     ],
     "specs": {
       "engine": "536 hp All-Electric AWD",
@@ -297,13 +297,13 @@
     "oldHourlyAed": 1150,
     "transferAed": 1390,
     "dailyAed": 7900,
-    "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg",
+    "image": "/src/assets/images/hero_ghost_sage_1796162309807.webp",
     "gallery": [
-      "/src/assets/images/hero_ghost_sage_1796162309807.jpg",
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+      "/src/assets/images/hero_ghost_sage_1796162309807.webp",
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp"
     ],
     "colors": [
-      { "name": "Brodgar Sage", "nameAr": "أخضر برودجار", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg" }
+      { "name": "Brodgar Sage", "nameAr": "أخضر برودجار", "hex": "#7FBFAE", "image": "/src/assets/images/hero_ghost_sage_1796162309807.webp" }
     ],
     "specs": {
       "engine": "4.0L V8 Twin-Turbo",
@@ -326,13 +326,13 @@
     "hourlyAed": 440,
     "transferAed": 560,
     "dailyAed": 3500,
-    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.webp",
     "gallery": [
-      "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+      "/src/assets/images/fleet_suv_rangerover_1796162310559.webp",
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp"
     ],
     "colors": [
-      { "name": "Sonic Quartz", "nameAr": "أبيض كوارتز", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg" }
+      { "name": "Sonic Quartz", "nameAr": "أبيض كوارتز", "hex": "#E5E7EB", "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.webp" }
     ],
     "specs": {
       "engine": "3.5L V6 Twin-Turbo",
@@ -355,13 +355,13 @@
     "hourlyAed": 720,
     "transferAed": 950,
     "dailyAed": 5800,
-    "image": "/src/assets/images/cabin_interior_detail_1796162311454.jpg",
+    "image": "/src/assets/images/cabin_interior_detail_1796162311454.webp",
     "gallery": [
-      "/src/assets/images/cabin_interior_detail_1796162311454.jpg",
-      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg"
+      "/src/assets/images/cabin_interior_detail_1796162311454.webp",
+      "/src/assets/images/dubai_chauffeur_skyline_1796162313072.webp"
     ],
     "colors": [
-      { "name": "Pearl Silver", "nameAr": "فضي لؤلؤي", "hex": "#C9CED6", "image": "/src/assets/images/cabin_interior_detail_1796162311454.jpg" }
+      { "name": "Pearl Silver", "nameAr": "فضي لؤلؤي", "hex": "#C9CED6", "image": "/src/assets/images/cabin_interior_detail_1796162311454.webp" }
     ],
     "specs": {
       "engine": "3.0L V6 Executive Chassis",

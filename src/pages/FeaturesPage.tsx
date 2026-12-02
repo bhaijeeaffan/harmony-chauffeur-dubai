@@ -60,7 +60,7 @@ export const FeaturesPage: React.FC = () => {
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
         <div className="lg:col-span-8 relative rounded-[36px] md:rounded-[44px] overflow-hidden min-h-[380px] sm:min-h-[480px] bg-[#E8E9EC] dark:bg-[#1B1C20] border border-black/8 dark:border-white/8">
           <SafeImage
-            src="/src/assets/images/cabin_interior_detail_1796162311454.jpg"
+            src="/src/assets/images/cabin_interior_detail_1796162311454.webp"
             alt="Interactive luxury rear cabin inspection"
             priority
             className="w-full h-full object-cover absolute inset-0"

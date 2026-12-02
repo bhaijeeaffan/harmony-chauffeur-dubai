@@ -15,7 +15,7 @@
     "descriptionAr": "يتابع سائقك الخاص حركة رحلتك مباشرة منذ الهبوط، ويستقبلك داخل صالة الوصول بترحيب راقٍ ويساعدك في الأمتعة إلى مقصورة مبردة ومجهزة مسبقاً.",
     "startingAed": 450,
     "unit": "per transfer",
-    "image": "/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg",
+    "image": "/src/assets/images/dubai_chauffeur_skyline_1796162313072.webp",
     "highlights": ["Live DXB / DWC / AUH flight tracking", "60 minutes complimentary arrival wait", "Private jet FBO tarmac access (Jetex & ExecuJet)", "Terminal meet & greet with luggage escort"]
   },
   {
@@ -34,7 +34,7 @@
     "descriptionAr": "احجز سيارة فاخرة مع سائق خاص لمدة تبدأ من 3 ساعات وحتى يوم كامل مع حرية تعديل وجهاتك في أي لحظة دون قيود.",
     "startingAed": 350,
     "unit": "per hour",
-    "image": "/src/assets/images/hero_sclass_silver_1796162307251.jpg",
+    "image": "/src/assets/images/hero_sclass_silver_1796162307251.webp",
     "highlights": ["Minimum 3-hour flexible booking", "Unlimited stops within Dubai", "Chauffeur remains on direct WhatsApp standby", "Ideal for shopping, dining, and back-to-back meetings"]
   },
   {
@@ -53,7 +53,7 @@
     "descriptionAr": "مصممة خصيصاً لقادة الأعمال والوفود الدبلوماسية مع التزام كامل بالسرية، والوصول المبكر بـ 15 دقيقة، وتنسيق مباشر مع المكتب التنفيذي.",
     "startingAed": 480,
     "unit": "per hour",
-    "image": "/src/assets/images/hero_maybach_slate_1796162308229.jpg",
+    "image": "/src/assets/images/hero_maybach_slate_1796162308229.webp",
     "highlights": ["Dedicated account manager & monthly invoicing", "5G mobile office Wi-Fi & privacy glass", "Multi-vehicle roadshow coordination", "15-minute early positioning guarantee"]
   },
   {
@@ -72,7 +72,7 @@
     "descriptionAr": "من وصول العروس بسيارة رولز رويس بلمسات أنيقة إلى تنسيق أسطول الضيوف لحفلات القصور والفعاليات الكبرى بدقة متناهية.",
     "startingAed": 1150,
     "unit": "per hour",
-    "image": "/src/assets/images/hero_ghost_sage_1796162309807.jpg",
+    "image": "/src/assets/images/hero_ghost_sage_1796162309807.webp",
     "highlights": ["Complimentary minimalist satin ribbon styling", "White-glove protocol chauffeurs", "Coordinated VIP guest shuttle fleet", "On-site event mobility captain"]
   },
   {
@@ -91,7 +91,7 @@
     "descriptionAr": "استكشف دبي وفق إيقاعك الخاص من متحف المستقبل ونخلة جميرا إلى حي السركال وشواطئ جميرا داخل مقصورة هادئة وفاخرة.",
     "startingAed": 1800,
     "unit": "half-day (5h)",
-    "image": "/src/assets/images/cabin_interior_detail_1796162311454.jpg",
+    "image": "/src/assets/images/cabin_interior_detail_1796162311454.webp",
     "highlights": ["Custom 5-hour or 10-hour itineraries", "Multilingual chauffeurs (EN / AR / RU / HI)", "Curated photo & dining stops", "Chilled refreshments and cold towels"]
   },
   {
@@ -110,7 +110,7 @@
     "descriptionAr": "حوّل رحلتك بين دبي وأبوظبي أو أي إمارة أخرى إلى تجربة مريحة ومنتجة بأسعار ثابتة وشفافة مع خيار الانتظار والعودة.",
     "startingAed": 950,
     "unit": "one-way",
-    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.jpg",
+    "image": "/src/assets/images/fleet_suv_rangerover_1796162310559.webp",
     "highlights": ["Dubai ↔ Abu Dhabi Louvre & Saadiyat Island", "Dubai ↔ Al Ain & Desert Resorts (Al Maha / Bab Al Shams)", "Fixed transparent all-inclusive Salik & fuel rates", "Same-day round-trip executive discounts"]
   }
 ]

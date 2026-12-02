@@ -9,19 +9,19 @@ const CHAPTERS = [
     id: 'arrival',
     label: '01. DXB Private Arrival',
     caption: 'Live aviation telemetry synchronizes your chauffeur to the terminal door.',
-    image: '/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg',
+    image: '/src/assets/images/dubai_chauffeur_skyline_1796162313072.webp',
   },
   {
     id: 'cabin',
     label: '02. Whisper-Quiet Cabin',
     caption: 'Acoustic privacy glass, quilted Nappa leather, and chilled Voss refreshments.',
-    image: '/src/assets/images/cabin_interior_detail_1796162311454.jpg',
+    image: '/src/assets/images/cabin_interior_detail_1796162311454.webp',
   },
   {
     id: 'fleet',
     label: '03. Flagship Studio Fleet',
     caption: 'Mercedes-Maybach S680, Rolls-Royce Ghost, and electric flagship sedans.',
-    image: '/src/assets/images/hero_maybach_slate_1796162308229.jpg',
+    image: '/src/assets/images/hero_maybach_slate_1796162308229.webp',
   },
 ];
 

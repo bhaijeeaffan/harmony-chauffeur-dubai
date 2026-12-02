@@ -32,7 +32,7 @@ export const AboutPage: React.FC = () => {
         <div className="lg:col-span-6">
           <div className="aspect-[16/11] rounded-[30px] overflow-hidden bg-[#ECECEF] dark:bg-[#141518]">
             <SafeImage
-              src="/src/assets/images/dubai_chauffeur_skyline_1796162313072.jpg"
+              src="/src/assets/images/dubai_chauffeur_skyline_1796162313072.webp"
               alt="Harmony Chauffeur welcoming guest with Dubai skyline"
               priority
               className="w-full h-full object-cover"
